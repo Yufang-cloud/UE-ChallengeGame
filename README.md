@@ -1,28 +1,40 @@
 # Project2-UE-ChallengeGame
 
-Unreal Engine 5.7 挑战闯关游戏项目。
+Unreal Engine 5.7 挑战闯关游戏。
 
 ## 环境要求
 
 - Unreal Engine 5.7+
-- Visual Studio 2022 / Rider（C++ 开发）
-- Git LFS（已配置，克隆前请确保已安装）
+- Visual Studio 2022 / Rider（如需添加 C++ 代码）
+- Git LFS
 
-## 克隆
+## 快速开始
 
 ```bash
 git lfs clone https://github.com/Yufang-cloud/Project2-UE-ChallengeGame.git
 ```
 
+右键 `ChallengeGame.uproject` → **Generate Visual Studio project files**（可选），然后双击打开。
+
+## 关卡
+
+- **Level_Scene_01** — 主游戏关卡（默认加载）
+
 ## 项目内容
 
-- 场景关卡（Level_Scene_01）
-- RPG 角色模型（Adventurer）及动画
-- 多种材质、网格体、贴图资源
-- 气球、木板、围栏等关卡互动元素
+| 目录 | 说明 |
+|------|------|
+| `Content/ChallengeGame/` | 场景关卡、材质、网格体、贴图等环境美术资源 |
+| `Content/Code/` | 游戏逻辑蓝图 — 角色控制、机关机制（检测点、弹射板等） |
+| `Content/RPG_Character/` | RPG 角色模型（Adventurer）+ 动画 |
+| `Content/FestivalFX/` | 特效资源包（粒子、烟火、灯光等） |
+| `Config/` | 引擎、输入、编辑器配置 |
 
-## 打开方式
+## 技术特性
 
-1. 克隆仓库
-2. 右键 `ChallengeGame.uproject` → **Generate Visual Studio project files**
-3. 双击 `ChallengeGame.uproject` 打开引擎
+- **纯蓝图项目**（暂无 C++ 代码）
+- **增强输入系统** — Enhanced Input（IA_Move / IA_Look / IA_Jump）
+- **Lumen** 全局光照与反射
+- **虚拟阴影贴图（VSM）**
+- **光线追踪** 已启用
+- **DX12 / SM6** 渲染管线
