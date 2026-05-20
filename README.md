@@ -1,11 +1,10 @@
 # Project2-UE-ChallengeGame
 
 Unreal Engine 5.7 挑战闯关游戏。
-
+——简单小项目
 ## 环境要求
 
 - Unreal Engine 5.7+
-- Visual Studio 2022 / Rider（如需添加 C++ 代码）
 - Git LFS
 
 ## 快速开始
